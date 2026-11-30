@@ -81,7 +81,7 @@ if (result.mp3) {
       const tvgLogoUrl = 'https://raw.githubusercontent.com/malimujo/HRT-Druga-brzina/main/drugabrzina.png';
 
   const m3uContent = `#EXTM3U
-#EXTINF:-1 tvg-logo="${tvgLogoUrl}" group-title="Slušaonica",${emisijaInfo}
+#EXTINF:-1 tvg-logo="${tvgLogoUrl}" group-title="SLUŠAONICA",${emisijaInfo}
 ${result.mp3}`;
 
   fs.writeFileSync('Druga_brzina.m3u', m3uContent);
